@@ -1,0 +1,10 @@
+/out/
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+local.properties
+*.log
+.DS_Store
+.idea/
+.gradle/
